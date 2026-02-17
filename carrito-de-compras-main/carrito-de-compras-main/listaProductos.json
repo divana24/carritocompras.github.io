@@ -1,0 +1,94 @@
+
+[
+    {
+      "precio": 60000,
+      "id": 1,
+      "title": "pizza hawaiana ",
+      "thumbnailUrl": "pizza.avif"
+  
+    },
+    {
+      "precio": 60000,
+      "id": 2,
+      "title": "Pizza pepperoni",
+      "thumbnailUrl": "pepe.png"
+    },
+    {
+      "precio": 50000,  
+      "id": 3,
+      "title": "pizza vegetariana",
+      "thumbnailUrl": "pizza_vegetariana.png"
+    },
+    {
+      "precio": 15000,
+      "id": 4,
+      "title": "hog dog",
+      "thumbnailUrl": "hog.png"
+    },
+    {
+      "precio": 20000,
+      "id": 5,
+      "title": "hog mexicano",
+      "thumbnailUrl": "mexi.png"
+    },
+    {
+      "precio": 18000,
+      "id": 6,
+      "title": "hog tocino",
+      "thumbnailUrl": "hogtoci.png"
+    },
+    {
+      "precio": 65000,
+      "id": 7,
+      "title": "pizza 3 estaciones",
+      "thumbnailUrl": "champi.png"
+    },
+    {
+      "precio": 65000,
+      "id": 8,
+      "title": "Vegetariana Premium",
+      "thumbnailUrl": "vegepre.png"
+    },
+    {
+      "precio": 70000,
+      "id": 9,
+      "title": "Pizza triple pepperoni",
+      "thumbnailUrl": "triple.png"
+    },
+    {
+      "precio": 65000,
+      "id": 10,
+      "title": "pizza carne veduras",
+      "thumbnailUrl": "carne.png"
+    },
+    {
+      "precio":30000 ,
+      "id": 5,
+      "title": "batido de fresa",
+      "thumbnailUrl": "molateada.png"
+    },
+    {
+      "precio": 10000,
+      "id": 11,
+      "title": "batidos con proteina",
+      "thumbnailUrl": "batidos.png"
+    },
+    {
+      "precio": 40000,
+      "id": 12,
+      "title": "jugos en leche",
+      "thumbnailUrl": "jugol.png"
+    },
+    {
+      "precio": 40000,
+      "id": 13,
+      "title": "coctel de piña",
+      "thumbnailUrl": "cocteles.png"
+    },
+    {
+      "precio": 50000,
+      "id": 14,
+      "title": "mateada de chocolate",
+      "thumbnailUrl": "chocl.png"
+    }
+  ]
